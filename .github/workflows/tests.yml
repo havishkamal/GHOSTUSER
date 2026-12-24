@@ -1,0 +1,19 @@
+# Runs setup.bat and the tests on a real Windows machine after each upload.
+# No API key is needed: the tests use a fake model.
+name: tests
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: .\setup.bat
+        shell: cmd
+      - run: .venv\Scripts\python.exe -m pytest -v
+        shell: cmd
