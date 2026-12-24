@@ -1,0 +1,7 @@
+[server]
+# Only this computer may open the UI: anyone who can reach it can spend your API key.
+address = "localhost"
+showEmailPrompt = false
+
+[browser]
+gatherUsageStats = false
