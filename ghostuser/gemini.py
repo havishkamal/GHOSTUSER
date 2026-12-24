@@ -11,7 +11,7 @@ from pydantic import ValidationError
 from .personas import Persona
 from .schema import ELEMENT_ACTIONS, Action, Observation
 
-DEFAULT_MODEL = "gemini-3.8-flash"
+DEFAULT_MODEL = "gemni-3.5-flash-lite"
 
 RESPONSE_SCHEMA = {
     "type": "object",
